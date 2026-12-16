@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>About Us | FutureTech Solutions</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- W3Schools Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <!-- Custom Brand CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+  <!-- ==================== NAVBAR ==================== -->
+  <nav class="navbar navbar-expand-sm bg-dark navbar-dark sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <i class="bi bi-hexagon-half text-info fs-3 me-2"></i>
+        <span class="fw-bold">FutureTech Solutions</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="collapsibleNavbar">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link fw-semibold" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active fw-semibold" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link fw-semibold" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link fw-semibold" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==================== PAGE HEADER ==================== -->
+  <div class="container-fluid bg-light py-5 border-bottom">
+    <div class="container">
+      <span class="badge bg-primary mb-2">Who We Are</span>
+      <h1 class="fw-bold">About FutureTech Solutions</h1>
+      <p class="lead text-muted mb-0">Empowering organizations with innovative, reliable, and scalable IT consulting.</p>
+    </div>
+  </div>
+
+  <!-- ==================== COMPANY STORY & MISSION ==================== -->
+  <div class="container py-5">
+    <div class="row g-5 align-items-center mb-5">
+      <div class="col-lg-6">
+        <h3 class="fw-bold mb-3">Our Story</h3>
+        <p class="text-muted">
+          Founded in 2021 by a team of cloud architects and cybersecurity engineers, <strong>FutureTech Solutions</strong>
+          was created to bridge the gap between complex enterprise technology and practical business execution.
+        </p>
+        <p class="text-muted">
+          Whether you are a fast-growing startup launching your first cloud platform or an established company
+          modernizing legacy servers, our consultants work side-by-side with your team from blueprint to deployment.
+        </p>
+
+        <!-- W3Schools Alert Box for Mission Statement -->
+        <div class="alert alert-info border-0 shadow-sm mt-4">
+          <h5 class="alert-heading fw-bold"><i class="bi bi-compass me-2"></i>Our Mission</h5>
+          <p class="mb-0">
+            To deliver secure, transparent, and intelligent IT consulting services that accelerate digital
+            transformation and generate measurable long-term value for every client.
+          </p>
+        </div>
+      </div>
+
+      <!-- Right Column: W3Schools Accordion for Core Values -->
+      <div class="col-lg-6">
+        <h4 class="fw-bold mb-3">Our Core Principles</h4>
+        <div class="accordion shadow-sm" id="valuesAccordion">
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#val1">
+                1. Tailored Solutions, Never Templates
+              </button>
+            </h2>
+            <div id="val1" class="accordion-collapse collapse show" data-bs-parent="#valuesAccordion">
+              <div class="accordion-body text-muted">
+                Every organization has unique workflows and compliance needs. We design custom architectures built
+                specifically around your budget and growth targets.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#val2">
+                2. Security Built Into Every Layer
+              </button>
+            </h2>
+            <div id="val2" class="accordion-collapse collapse" data-bs-parent="#valuesAccordion">
+              <div class="accordion-body text-muted">
+                We follow zero-trust security standards from day one, protecting your cloud infrastructure, APIs,
+                and customer databases against modern threats.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#val3">
+                3. Clear KPIs &amp; Transparent Pricing
+              </button>
+            </h2>
+            <div id="val3" class="accordion-collapse collapse" data-bs-parent="#valuesAccordion">
+              <div class="accordion-body text-muted">
+                No hidden retainers or surprise fees. Every engagement includes milestone timelines and measurable
+                performance benchmarks.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== LEADERSHIP TEAM (W3SCHOOLS CARDS) ==================== -->
+    <h3 class="fw-bold text-center mb-4">Meet Our Leadership Team</h3>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card border-0 shadow-sm text-center p-4 brand-card">
+          <i class="bi bi-person-circle display-4 text-primary mb-2"></i>
+          <h5 class="fw-bold mb-1">Alex Rivera</h5>
+          <span class="badge bg-primary-subtle text-primary mb-2 mx-auto">Founder &amp; Principal Architect</span>
+          <p class="small text-muted mb-0">12+ years designing distributed cloud systems for FinTech and SaaS startups.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card border-0 shadow-sm text-center p-4 brand-card">
+          <i class="bi bi-person-circle display-4 text-primary mb-2"></i>
+          <h5 class="fw-bold mb-1">Priya Nair</h5>
+          <span class="badge bg-primary-subtle text-primary mb-2 mx-auto">Head of Cybersecurity</span>
+          <p class="small text-muted mb-0">CISSP-certified specialist in ISO 27001 compliance and threat defense.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card border-0 shadow-sm text-center p-4 brand-card">
+          <i class="bi bi-person-circle display-4 text-primary mb-2"></i>
+          <h5 class="fw-bold mb-1">Marcus Chen</h5>
+          <span class="badge bg-primary-subtle text-primary mb-2 mx-auto">Director of Managed IT</span>
+          <p class="small text-muted mb-0">Leads 24/7 DevOps automation and enterprise infrastructure reliability.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-dark text-white text-center py-4 mt-auto">
+    <div class="container">
+      <p class="mb-1 fw-bold">FutureTech Solutions</p>
+      <p class="small text-secondary mb-0">&copy; 2026 FutureTech Solutions. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
