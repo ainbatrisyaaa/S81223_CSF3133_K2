@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Quiz Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Dynamic Quiz Application</h1>
+        <p>Test your knowledge and challenge yourself!</p>
+    </header>
+
+    <main>
+        <section class="quiz-container">
+
+            <div id="start-screen">
+                <h2>Welcome to the Quiz!</h2>
+                <p>Answer the questions before the timer runs out.</p>
+                <button id="start-btn">Start Quiz</button>
+            </div>
+
+            <div id="quiz-screen" hidden>
+
+                <div class="quiz-info">
+                    <p id="question-number">Question 1</p>
+                    <p id="timer">Time: 15s</p>
+                </div>
+
+                <h2 id="question">Question will appear here</h2>
+
+                <div id="answer-buttons" class="answer-buttons">
+                </div>
+
+                <p id="feedback" aria-live="polite"></p>
+
+                <button id="next-btn" hidden>Next Question</button>
+
+            </div>
+
+            <div id="result-screen" hidden>
+                <h2>Quiz Completed!</h2>
+                <p id="final-score"></p>
+                <button id="restart-btn">Restart Quiz</button>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Dynamic Quiz Application</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
