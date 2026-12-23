@@ -1,0 +1,122 @@
+/* ==========================================================================
+   Theme Variables & Typography
+   Overrides Bootstrap 5 primary branding and sets Google Fonts + readability.
+   ========================================================================== */
+:root {
+  --bs-primary: #6f2dbd;
+  --bs-primary-rgb: 111, 45, 189;
+  --bs-link-color: #6f2dbd;
+  --bs-link-hover-color: #4f1d8c;
+  --bs-body-font-family: "Plus Jakarta Sans", Arial, sans-serif;
+  --tz-heading-font: "Space Grotesk", Arial, sans-serif;
+  --tz-accent: #ffb703;
+}
+
+body {
+  font-family: var(--bs-body-font-family);
+  background-color: #f8f7fc;
+}
+
+h1, h2, h3, h4, h5, .navbar-brand {
+  font-family: var(--tz-heading-font);
+}
+
+p {
+  line-height: 1.6;
+}
+
+/* ==========================================================================
+   Navigation Bar & Active Link State
+   ========================================================================== */
+.tz-navbar {
+  background-color: #5b21b6;
+}
+
+.navbar-brand {
+  font-size: 1.4rem;
+  text-align: center;
+}
+
+.navbar-dark .navbar-nav .nav-link.active {
+  color: var(--tz-accent);
+  border-bottom: 2px solid var(--tz-accent);
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   Hero Header (Cover Background + High-Contrast Text)
+   ========================================================================== */
+.tz-hero {
+  background:
+    linear-gradient(120deg, rgba(46, 16, 101, 0.92), rgba(109, 40, 217, 0.85)),
+    url("../assets/images/hero.jpg") center / cover no-repeat;
+  background-size: cover;
+}
+
+.tz-hero-media {
+  background: rgba(15, 23, 42, 0.55);
+  backdrop-filter: blur(4px);
+}
+
+/* ==========================================================================
+   Section Headings & Product Cards
+   ========================================================================== */
+.tz-section-title {
+  display: inline-block;
+  border-bottom: 3px solid var(--bs-primary);
+  padding-bottom: 0.25rem;
+}
+
+.tz-card {
+  margin-bottom: 20px;
+  border-radius: 12px;
+  border: 1px solid rgba(111, 45, 189, 0.14);
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tz-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 22px rgba(46, 16, 101, 0.16);
+}
+
+.tz-card-thumb {
+  height: 165px;
+  background-size: cover;
+}
+
+.tz-thumb-mouse {
+  background: linear-gradient(135deg, #7c3aed, #3b82f6);
+}
+
+.tz-thumb-hub {
+  background: linear-gradient(135deg, #f59e0b, #9333ea);
+}
+
+.tz-thumb-stand {
+  background: linear-gradient(135deg, #6366f1, #1e293b);
+}
+
+.tz-price {
+  color: var(--bs-primary);
+  font-size: 1.05rem;
+}
+
+/* Primary button styling aligned with theme */
+.btn-primary {
+  --bs-btn-bg: var(--bs-primary);
+  --bs-btn-border-color: var(--bs-primary);
+  --bs-btn-hover-bg: #5b21b6;
+  --bs-btn-hover-border-color: #5b21b6;
+}
+
+/* ==========================================================================
+   Footer
+   ========================================================================== */
+.tz-footer {
+  background-color: #212529;
+  color: #fff;
+  text-align: center;
+  padding: 28px 16px;
+  margin-top: 48px;
+}
